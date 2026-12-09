@@ -84,4 +84,12 @@ all packages that allow it (the 11.4.0.0-rc3 release notes name core 11.4.11 as 
 distribution (e.g. `drupal/shield`, `drupal/simple_oauth`) update only when the site's own constraint allows it.
 Run `composer audit` on your own site after the update. For the GroupEx Pro advisory see above.
 
+### 11.4.0.1
+
+Update to 11.4.0.1 (`composer update ycloudyusa/yusaopeny -W`, then `drush updb`). It drops `drupal/media_directories`,
+whose security advisories (SA-CONTRIB-2026-348, -349) make Composer refuse to resolve 11.4.0.0 without a lock file,
+requires `drupal/entity_browser` `^2.18` directly, and raises `drupal/better_exposed_filters` to `^7.1.2`, whose post
+updates Better Exposed Filters 8 (Drupal 12) requires. If your root `composer.json` lists `drupal/media_directories`,
+remove it. Details: [Digital Services Release 11.4.0.1]({{< relref "/blog/releases/release-ds-11.4.0.1" >}}).
+
 Full technical notes, package tables and all PRs/MRs: [Digital Services Release 11.4.0.0]({{< relref "/blog/releases/release-ds-11.4.0.0" >}}).

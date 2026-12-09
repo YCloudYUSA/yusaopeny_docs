@@ -66,6 +66,8 @@ These supplemental documents elaborate on a few specific cases:
   **⚠️ Upgrade path requirement:** You must upgrade to **11.1.0.2** first before upgrading to 11.3.1.0. Do not skip directly from 11.1.0.0 to 11.3.x.
 
 - **`11.3.1.6`** - Constrains `drupal/core` and `drupal/core-composer-scaffold` to `>=11.3 <11.4`. Drupal core 11.4 introduces errors in the distribution, so this release pins sites to the 11.3.x line. **Do not upgrade Drupal core to 11.4 on this release** — a later release will lift the constraint once 11.4+ compatibility is verified.
+- **`11.4.0.0`** - Drupal core 11.4. Upgrade from 11.3.1.x; see the [developer notes]({{< relref "/docs/developer/release-11.4.0.0" >}}) for the root `composer.json` requires to remove before the update.
+- **`11.4.0.1`** - Drops `drupal/media_directories` (security advisories block it in Composer, so `composer update` on 11.4.0.0 can fail) and requires `drupal/better_exposed_filters` `^7.1.2`. **Update to 11.4.0.1 and run `drush updb` before moving to Drupal 12:** Better Exposed Filters 8 needs the post updates of 7.1.2 to have run. See [Release 11.4.0.1]({{< relref "/blog/releases/release-ds-11.4.0.1" >}}).
 
 ---
 See [Version Constraints practices for YMCA Website Services]({{< relref "Composer-version-constraints-for-Open-Y" >}})
