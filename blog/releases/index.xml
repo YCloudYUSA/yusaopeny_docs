@@ -52,7 +52,23 @@ so a site has to run them on 11.4 before it can move to Drupal 12.&lt;/li>
 &lt;div class="highlight">&lt;pre tabindex="0" class="chroma">&lt;code class="language-bash" data-lang="bash">&lt;span class="line">&lt;span class="cl">composer update ycloudyusa/yusaopeny -W
 &lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">drush updb -y
 &lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">drush cr
-&lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;p>If your own root &lt;code>composer.json&lt;/code> still lists &lt;code>drupal/media_directories&lt;/code>, remove it there too.&lt;/p></description></item><item><title>Digital Services Release 11.4.0.0</title><link>/blog/2026/11/04/digital-services-release-11.4.0.0/</link><pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate><guid>/blog/2026/11/04/digital-services-release-11.4.0.0/</guid><description>&lt;p>By role: 
+&lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;p>If your own root &lt;code>composer.json&lt;/code> still lists &lt;code>drupal/media_directories&lt;/code>, remove it there too.&lt;/p></description></item><item><title>Digital Services Release 12.0.0.0-alpha1</title><link>/blog/2026/12/09/digital-services-release-12.0.0.0-alpha1/</link><pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate><guid>/blog/2026/12/09/digital-services-release-12.0.0.0-alpha1/</guid><description>&lt;p>&lt;strong>Full Changelog&lt;/strong>: 
+
+
+
+&lt;a href="https://github.com/YCloudYUSA/yusaopeny/compare/11.4.0.1...12.0.0.0-alpha1" target="_blank">https://github.com/YCloudYUSA/yusaopeny/compare/11.4.0.1...12.0.0.0-alpha1&lt;/a>&lt;/p>
+
+
+&lt;div class="alert alert-warning" role="alert">
+&lt;h4 class="alert-heading">Alpha: do not update live sites&lt;/h4>
+
+ &lt;p>&lt;code>12.0.0.0-alpha1&lt;/code> is the first release of the distribution for &lt;strong>Drupal 12 only&lt;/strong> (constraints &lt;code>^12&lt;/code>; it cannot be installed on Drupal 11). It is for testing: &lt;strong>live sites must not be updated to it&lt;/strong> and stay on 
+&lt;p>&lt;a href="https://github.com/YCloudYUSA/yusaopeny/releases/tag/11.4.0.1" target="_blank">11.4.0.1&lt;/a>. An alpha for Drupal 11.5 may follow as a separate release.&lt;/p>&lt;/p>
+
+
+&lt;/div>
+
+&lt;p>Package tables compare the 11.4 build (core 11.4.14, &lt;code>ycloudyusa/yusaopeny&lt;/code> 11.4.0.0) with the Drupal 12 build lock of 2026-12-07, updated where a later change is named. Anything not confirmed is marked &lt;strong>unknown&lt;/strong> or &lt;strong>to confirm&lt;/strong>.&lt;/p></description></item><item><title>Digital Services Release 11.4.0.0</title><link>/blog/2026/11/04/digital-services-release-11.4.0.0/</link><pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate><guid>/blog/2026/11/04/digital-services-release-11.4.0.0/</guid><description>&lt;p>By role: 
 
 
 
