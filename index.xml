@@ -186,7 +186,61 @@ and session field from &lt;code>openy_node_session&lt;/code> 2.4 (Activity Finde
 &lt;li>Smoother editing experience when building complex layouts&lt;/li>
 &lt;/ul>
 &lt;h3 id="-theme--styling-updates">🎨 Theme &amp;amp; Styling Updates&lt;a class="td-heading-self-link" href="#-theme--styling-updates" aria-label="Heading self-link">&lt;/a>&lt;/h3>
-&lt;p>&lt;strong>Y Styles expansion:&lt;/strong>&lt;/p></description></item><item><title>Digital Services Release 11.4.0.0</title><link>/blog/2026/11/04/digital-services-release-11.4.0.0/</link><pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate><guid>/blog/2026/11/04/digital-services-release-11.4.0.0/</guid><description>&lt;p>By role: 
+&lt;p>&lt;strong>Y Styles expansion:&lt;/strong>&lt;/p></description></item><item><title>Digital Services Release 11.4.0.1</title><link>/blog/2026/12/09/digital-services-release-11.4.0.1/</link><pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate><guid>/blog/2026/12/09/digital-services-release-11.4.0.1/</guid><description>&lt;p>Patch release of the 11.4 line. One change: 
+
+
+
+&lt;a href="https://github.com/YCloudYUSA/yusaopeny/pull/406" target="_blank">PR #406&lt;/a>.
+For the 11.4 upgrade itself see 
+
+
+
+
+ 
+ 
+ 
+ &lt;a href="/blog/2026/11/04/digital-services-release-11.4.0.0/">Digital Services Release 11.4.0.0&lt;/a>
+and the 
+
+
+
+
+ 
+ 
+ 
+ &lt;a href="/docs/developer/release-11.4.0.0/">developer notes&lt;/a>.&lt;/p>
+&lt;h2 id="updates--new-features">Updates &amp;amp; New Features&lt;a class="td-heading-self-link" href="#updates--new-features" aria-label="Heading self-link">&lt;/a>&lt;/h2>
+&lt;ul>
+&lt;li>&lt;strong>&lt;code>composer update&lt;/code> works again on 11.4:&lt;/strong>
+Composer now refuses packages with open security advisories. &lt;code>drupal/media_directories&lt;/code> 2.2.x is covered by
+
+
+
+
+&lt;a href="https://www.drupal.org/sa-contrib-2026-348" target="_blank">SA-CONTRIB-2026-348&lt;/a> and
+
+
+
+
+&lt;a href="https://www.drupal.org/sa-contrib-2026-349" target="_blank">SA-CONTRIB-2026-349&lt;/a> (every version below 3.0.1; 2.2.x has no fix),
+so an 11.4.0.0 build without a lock file stopped with
+&amp;ldquo;these were not loaded, because they are affected by security advisories&amp;rdquo;.
+The distribution no longer requires &lt;code>drupal/media_directories&lt;/code>. It already uninstalls the module in
+&lt;code>openy_post_update_a_migrate_media_directories_to_tags()&lt;/code> and &lt;code>openy_post_update_deprecate_entity_browser_media_directories()&lt;/code>.&lt;/li>
+&lt;li>&lt;strong>&lt;code>drupal/entity_browser&lt;/code> is now required directly&lt;/strong> (&lt;code>^2.18&lt;/code>). Until now it came only through &lt;code>media_directories&lt;/code>,
+and some sites still have it enabled, so its code stays.&lt;/li>
+&lt;li>&lt;strong>Better Exposed Filters 7.1.2 or newer:&lt;/strong>
+&lt;code>drupal/better_exposed_filters&lt;/code> is raised to &lt;code>^7.1.2&lt;/code>. 7.1.2 is the first release with the post updates
+&lt;code>better_exposed_filters_post_update_remove_sort_options_unsupported_key&lt;/code> and
+&lt;code>better_exposed_filters_post_update_scrollable_params&lt;/code>. Better Exposed Filters 8.0.0 (the Drupal 12 line) removes them,
+so a site has to run them on 11.4 before it can move to Drupal 12.&lt;/li>
+&lt;/ul>
+&lt;hr>
+&lt;h2 id="upgrade">Upgrade&lt;a class="td-heading-self-link" href="#upgrade" aria-label="Heading self-link">&lt;/a>&lt;/h2>
+&lt;div class="highlight">&lt;pre tabindex="0" class="chroma">&lt;code class="language-bash" data-lang="bash">&lt;span class="line">&lt;span class="cl">composer update ycloudyusa/yusaopeny -W
+&lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">drush updb -y
+&lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">drush cr
+&lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;p>If your own root &lt;code>composer.json&lt;/code> still lists &lt;code>drupal/media_directories&lt;/code>, remove it there too.&lt;/p></description></item><item><title>Digital Services Release 11.4.0.0</title><link>/blog/2026/11/04/digital-services-release-11.4.0.0/</link><pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate><guid>/blog/2026/11/04/digital-services-release-11.4.0.0/</guid><description>&lt;p>By role: 
 
 
 
