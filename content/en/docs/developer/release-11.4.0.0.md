@@ -92,4 +92,11 @@ requires `drupal/entity_browser` `^2.18` directly, and raises `drupal/better_exp
 updates Better Exposed Filters 8 (Drupal 12) requires. If your root `composer.json` lists `drupal/media_directories`,
 remove it. Details: [Digital Services Release 11.4.0.1]({{< relref "/blog/releases/release-ds-11.4.0.1" >}}).
 
+### 11.4.0.2
+
+Update to 11.4.0.2 (`composer update ycloudyusa/yusaopeny -W`, then `drush updb`). It requires `composer/installers`
+`^2.4`, because advisory PKSA-34nn-8jjm-w4x3 makes Composer refuse every 1.x release, and keeps Drupal core on 11.4
+(`^11.4, <11.5`): with `^11.4` the same update moved a site to core 11.5.0. Details:
+[Digital Services Release 11.4.0.2]({{< relref "/blog/releases/release-ds-11.4.0.2" >}}).
+
 Full technical notes, package tables and all PRs/MRs: [Digital Services Release 11.4.0.0]({{< relref "/blog/releases/release-ds-11.4.0.0" >}}).
