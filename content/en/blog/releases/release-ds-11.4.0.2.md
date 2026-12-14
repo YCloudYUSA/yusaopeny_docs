@@ -41,6 +41,6 @@ A site that installs from its `composer.lock` without an update is not affected 
 
 ### YCloudYUSA/yusaopeny
 * 11.4.x: require composer/installers ^2.4 (advisory PKSA-34nn-8jjm-w4x3) in https://github.com/YCloudYUSA/yusaopeny/pull/413
-* 11.4.x: keep Drupal core on 11.4 in https://github.com/YCloudYUSA/yusaopeny/pull/415
+* 11.4.x: keep Drupal core on 11.4 (^11.4, <11.5) in https://github.com/YCloudYUSA/yusaopeny/pull/415
 
 **Full Changelog**: https://github.com/YCloudYUSA/yusaopeny/compare/11.4.0.1...11.4.0.2
