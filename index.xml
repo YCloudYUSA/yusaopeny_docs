@@ -186,7 +186,58 @@ and session field from &lt;code>openy_node_session&lt;/code> 2.4 (Activity Finde
 &lt;li>Smoother editing experience when building complex layouts&lt;/li>
 &lt;/ul>
 &lt;h3 id="-theme--styling-updates">🎨 Theme &amp;amp; Styling Updates&lt;a class="td-heading-self-link" href="#-theme--styling-updates" aria-label="Heading self-link">&lt;/a>&lt;/h3>
-&lt;p>&lt;strong>Y Styles expansion:&lt;/strong>&lt;/p></description></item><item><title>Digital Services Release 11.4.0.1</title><link>/blog/2026/12/09/digital-services-release-11.4.0.1/</link><pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate><guid>/blog/2026/12/09/digital-services-release-11.4.0.1/</guid><description>&lt;p>Patch release of the 11.4 line. One change: 
+&lt;p>&lt;strong>Y Styles expansion:&lt;/strong>&lt;/p></description></item><item><title>Digital Services Release 11.4.0.2</title><link>/blog/2026/12/14/digital-services-release-11.4.0.2/</link><pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate><guid>/blog/2026/12/14/digital-services-release-11.4.0.2/</guid><description>&lt;p>Patch release of the 11.4 line. Two changes: 
+
+
+
+&lt;a href="https://github.com/YCloudYUSA/yusaopeny/pull/413" target="_blank">PR #413&lt;/a> and
+
+
+
+
+&lt;a href="https://github.com/YCloudYUSA/yusaopeny/pull/415" target="_blank">PR #415&lt;/a>.
+For the 11.4 upgrade itself see 
+
+
+
+
+ 
+ 
+ 
+ &lt;a href="/blog/2026/11/04/digital-services-release-11.4.0.0/">Digital Services Release 11.4.0.0&lt;/a>
+and the 
+
+
+
+
+ 
+ 
+ 
+ &lt;a href="/docs/developer/release-11.4.0.0/">developer notes&lt;/a>.&lt;/p>
+&lt;h2 id="updates--new-features">Updates &amp;amp; New Features&lt;a class="td-heading-self-link" href="#updates--new-features" aria-label="Heading self-link">&lt;/a>&lt;/h2>
+&lt;ul>
+&lt;li>&lt;strong>&lt;code>composer update&lt;/code> works again on 11.4:&lt;/strong>
+Packagist advisory 
+
+
+
+&lt;a href="https://packagist.org/security-advisories/PKSA-34nn-8jjm-w4x3" target="_blank">PKSA-34nn-8jjm-w4x3&lt;/a>
+(path traversal via a package-controlled install name) covers every &lt;code>composer/installers&lt;/code> release before 2.4.0.
+Composer refuses packages with open advisories, and 11.4.0.1 required &lt;code>composer/installers&lt;/code> &lt;code>^1.2&lt;/code>, so a build without a
+lock file and any &lt;code>composer update&lt;/code> stopped with
+&amp;ldquo;these were not loaded, because they are affected by security advisories (&amp;ldquo;PKSA-34nn-8jjm-w4x3&amp;rdquo;)&amp;rdquo;.
+The distribution now requires &lt;code>composer/installers&lt;/code> &lt;code>^2.4&lt;/code>.&lt;/li>
+&lt;li>&lt;strong>The 11.4 line stays on Drupal core 11.4:&lt;/strong>
+Drupal 11.5.0 is out. With &lt;code>^11.4&lt;/code>, &lt;code>composer update ycloudyusa/yusaopeny -W&lt;/code> moved an 11.4 site to core 11.5.0.
+&lt;code>drupal/core&lt;/code> and &lt;code>drupal/core-composer-scaffold&lt;/code> are now &lt;code>^11.4, &amp;lt;11.5&lt;/code>. Drupal 11.5 comes with its own release line.&lt;/li>
+&lt;/ul>
+&lt;hr>
+&lt;h2 id="upgrade">Upgrade&lt;a class="td-heading-self-link" href="#upgrade" aria-label="Heading self-link">&lt;/a>&lt;/h2>
+&lt;div class="highlight">&lt;pre tabindex="0" class="chroma">&lt;code class="language-bash" data-lang="bash">&lt;span class="line">&lt;span class="cl">composer update ycloudyusa/yusaopeny -W
+&lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">drush updb -y
+&lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">drush cr
+&lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;p>The update brings &lt;code>composer/installers&lt;/code> 2.4.0 and keeps Drupal core on 11.4.
+A site that installs from its &lt;code>composer.lock&lt;/code> without an update is not affected by the advisory.&lt;/p></description></item><item><title>Digital Services Release 11.4.0.1</title><link>/blog/2026/12/09/digital-services-release-11.4.0.1/</link><pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate><guid>/blog/2026/12/09/digital-services-release-11.4.0.1/</guid><description>&lt;p>Patch release of the 11.4 line. One change: 
 
 
 
