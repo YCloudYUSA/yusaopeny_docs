@@ -186,7 +186,75 @@ and session field from &lt;code>openy_node_session&lt;/code> 2.4 (Activity Finde
 &lt;li>Smoother editing experience when building complex layouts&lt;/li>
 &lt;/ul>
 &lt;h3 id="-theme--styling-updates">🎨 Theme &amp;amp; Styling Updates&lt;a class="td-heading-self-link" href="#-theme--styling-updates" aria-label="Heading self-link">&lt;/a>&lt;/h3>
-&lt;p>&lt;strong>Y Styles expansion:&lt;/strong>&lt;/p></description></item><item><title>Digital Services Release 11.4.0.2</title><link>/blog/2026/12/14/digital-services-release-11.4.0.2/</link><pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate><guid>/blog/2026/12/14/digital-services-release-11.4.0.2/</guid><description>&lt;p>Patch release of the 11.4 line. Two changes: 
+&lt;p>&lt;strong>Y Styles expansion:&lt;/strong>&lt;/p></description></item><item><title>Digital Services Release 11.5.0.0-rc1</title><link>/blog/2026/12/15/digital-services-release-11.5.0.0-rc1/</link><pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate><guid>/blog/2026/12/15/digital-services-release-11.5.0.0-rc1/</guid><description>&lt;p>&lt;strong>Full Changelog&lt;/strong>: 
+
+
+
+&lt;a href="https://github.com/YCloudYUSA/yusaopeny/compare/11.4.0.2...11.5.0.0-rc1" target="_blank">https://github.com/YCloudYUSA/yusaopeny/compare/11.4.0.2...11.5.0.0-rc1&lt;/a>&lt;/p>
+
+
+&lt;div class="alert alert-warning" role="alert">
+&lt;h4 class="alert-heading">Release candidate: test on staging first&lt;/h4>
+
+ &lt;p>&lt;code>11.5.0.0-rc1&lt;/code> is a pre-release for testing on staging. Keep live sites on
+&lt;p>&lt;a href="https://github.com/YCloudYUSA/yusaopeny/releases/tag/11.4.0.2" target="_blank">11.4.0.2&lt;/a>, which remains the latest release, until
+&lt;code>11.5.0.0&lt;/code> is out.&lt;/p>&lt;/p>
+
+
+&lt;/div>
+
+&lt;p>The 11.5 line is the 11.4 line plus only what Drupal core 11.5 needs. The admin UI stays on Toolbar, same as on 11.4.
+For the 11.4 upgrade itself, see 
+
+
+
+
+ 
+ 
+ 
+ &lt;a href="/blog/2026/11/04/digital-services-release-11.4.0.0/">Digital Services Release 11.4.0.0&lt;/a>.&lt;/p>
+&lt;h2 id="updates--new-features">Updates &amp;amp; New Features&lt;a class="td-heading-self-link" href="#updates--new-features" aria-label="Heading self-link">&lt;/a>&lt;/h2>
+&lt;ul>
+&lt;li>&lt;strong>Drupal core 11.5:&lt;/strong>
+&lt;code>drupal/core&lt;/code> and &lt;code>drupal/core-composer-scaffold&lt;/code> are &lt;code>^11.5&lt;/code> (built and tested on 11.5.0, PHP 8.5), and the profile
+requires core &lt;code>^11.5&lt;/code>. Core 11.5 still ships every module that Drupal 12 removes, so no contrib copies are added.&lt;/li>
+&lt;li>&lt;strong>Library order on core 11.5:&lt;/strong>
+Core 11.5 loads library assets strictly by their declared dependencies. Two contrib modules relied on the old order and
+are now patched with the upstream fixes:
+&lt;ul>
+&lt;li>&lt;code>drupal/webform&lt;/code>: 
+
+
+
+&lt;a href="https://www.drupal.org/node/3640961" target="_blank">#3640961&lt;/a>, fixes &lt;code>jQuery is not defined&lt;/code> on pages with webform
+elements;&lt;/li>
+&lt;li>&lt;code>drupal/ckeditor5_plugin_pack&lt;/code>: 
+
+
+
+&lt;a href="https://www.drupal.org/node/3645798" target="_blank">#3645798&lt;/a>, fixes CKEditor 5 fields failing to
+load.&lt;/li>
+&lt;/ul>
+&lt;/li>
+&lt;li>&lt;strong>Core patch 
+
+
+
+&lt;a href="https://www.drupal.org/node/3492438" target="_blank">#3492438&lt;/a>:&lt;/strong>
+Uses only the source changes from merge request 14231, because its test hunk does not apply to core 11.5.0.&lt;/li>
+&lt;li>&lt;strong>&lt;code>composer/installers&lt;/code> &lt;code>^2.4&lt;/code>:&lt;/strong> same as in 
+
+
+
+
+ 
+ 
+ 
+ &lt;a href="/blog/2026/12/14/digital-services-release-11.4.0.2/">11.4.0.2&lt;/a>.&lt;/li>
+&lt;/ul>
+&lt;hr>
+&lt;h2 id="upgrade">Upgrade&lt;a class="td-heading-self-link" href="#upgrade" aria-label="Heading self-link">&lt;/a>&lt;/h2>
+&lt;p>From 11.4.0.2:&lt;/p></description></item><item><title>Digital Services Release 11.4.0.2</title><link>/blog/2026/12/14/digital-services-release-11.4.0.2/</link><pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate><guid>/blog/2026/12/14/digital-services-release-11.4.0.2/</guid><description>&lt;p>Patch release of the 11.4 line. Two changes: 
 
 
 
