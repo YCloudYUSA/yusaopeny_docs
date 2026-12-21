@@ -47,7 +47,35 @@ to 7.19.1.&lt;/li>
 &lt;/ul>
 &lt;hr>
 &lt;h2 id="upgrade">Upgrade&lt;a class="td-heading-self-link" href="#upgrade" aria-label="Heading self-link">&lt;/a>&lt;/h2>
-&lt;p>Before you start, check two things:&lt;/p></description></item><item><title>Digital Services Release 11.5.0.0-rc1</title><link>/blog/2026/12/15/digital-services-release-11.5.0.0-rc1/</link><pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate><guid>/blog/2026/12/15/digital-services-release-11.5.0.0-rc1/</guid><description>&lt;p>&lt;strong>Full Changelog&lt;/strong>: 
+&lt;p>Before you start, check two things:&lt;/p></description></item><item><title>Digital Services Release 12.0.0.0-alpha2</title><link>/blog/2026/12/21/digital-services-release-12.0.0.0-alpha2/</link><pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate><guid>/blog/2026/12/21/digital-services-release-12.0.0.0-alpha2/</guid><description>&lt;p>&lt;strong>Full Changelog&lt;/strong>: 
+
+
+
+&lt;a href="https://github.com/YCloudYUSA/yusaopeny/compare/12.0.0.0-alpha1...12.0.0.0-alpha2" target="_blank">https://github.com/YCloudYUSA/yusaopeny/compare/12.0.0.0-alpha1...12.0.0.0-alpha2&lt;/a>&lt;/p>
+
+
+&lt;div class="alert alert-warning" role="alert">
+&lt;h4 class="alert-heading">Alpha: do not update live sites&lt;/h4>
+
+ &lt;p>&lt;code>12.0.0.0-alpha2&lt;/code> is the second distribution release for &lt;strong>Drupal 12 only&lt;/strong> (&lt;code>^12&lt;/code> constraint; it cannot be installed on Drupal 11). It is for testing only: &lt;strong>do not update live sites to it&lt;/strong> — keep them on the latest release, 
+&lt;p>&lt;a href="https://github.com/YCloudYUSA/yusaopeny/releases/tag/11.5.0.0" target="_blank">11.5.0.0&lt;/a>.&lt;/p>&lt;/p>
+
+
+&lt;/div>
+
+&lt;p>GitHub release: 
+
+
+
+&lt;a href="https://github.com/YCloudYUSA/yusaopeny/releases/tag/12.0.0.0-alpha2" target="_blank">12.0.0.0-alpha2&lt;/a>. For changes introduced in the first alpha (removed modules, the core Navigation admin UI, and packages from drupal.org merge requests), see 
+
+
+
+
+ 
+ 
+ 
+ &lt;a href="/blog/2026/12/09/digital-services-release-12.0.0.0-alpha1/">Digital Services Release 12.0.0.0-alpha1&lt;/a>.&lt;/p></description></item><item><title>Digital Services Release 11.5.0.0-rc1</title><link>/blog/2026/12/15/digital-services-release-11.5.0.0-rc1/</link><pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate><guid>/blog/2026/12/15/digital-services-release-11.5.0.0-rc1/</guid><description>&lt;p>&lt;strong>Full Changelog&lt;/strong>: 
 
 
 
@@ -233,6 +261,17 @@ so a site has to run them on 11.4 before it can move to Drupal 12.&lt;/li>
  &lt;p>&lt;code>12.0.0.0-alpha1&lt;/code> is the first release of the distribution for &lt;strong>Drupal 12 only&lt;/strong> (constraints &lt;code>^12&lt;/code>; it cannot be installed on Drupal 11). It is for testing: &lt;strong>live sites must not be updated to it&lt;/strong> and stay on 
 &lt;p>&lt;a href="https://github.com/YCloudYUSA/yusaopeny/releases/tag/11.4.0.1" target="_blank">11.4.0.1&lt;/a>. An alpha for Drupal 11.5 may follow as a separate release.&lt;/p>&lt;/p>
 
+
+&lt;/div>
+
+
+
+&lt;div class="alert alert-info" role="alert">
+&lt;h4 class="alert-heading">Upgrade path changed in 12.0.0.0-alpha2&lt;/h4>
+
+ &lt;p>Starting with 
+&lt;pre>&lt;code> &amp;lt;a href=&amp;quot;/blog/2026/12/21/digital-services-release-12.0.0.0-alpha2/&amp;quot;&amp;gt;12.0.0.0-alpha2&amp;lt;/a&amp;gt;, 11.5.0.0 is a required step: update your site to 11.5.0.0 and run &amp;lt;code&amp;gt;drush updb&amp;lt;/code&amp;gt; before moving to Drupal 12. The Upgrade steps below remain as written for alpha1.&amp;lt;/p&amp;gt;
+&lt;/code>&lt;/pre>
 
 &lt;/div>
 
