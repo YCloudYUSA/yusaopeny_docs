@@ -6,9 +6,24 @@ If you need to prepare server for the YMCA Website Services instance, here below
 
 ## System Requirements
 
-### For Drupal 11 (Current Version)
+### For Drupal 12 (12.0.0.0 alpha releases)
 
-- **Drupal**: 11.3.x (as of YMCA Website Services 11.3.1.0)
+- **Drupal**: 12.0.x
+- **PHP**: 8.5 (recommended 8.5.13), compiled with argon2 support for password hashing
+- **Composer**: 2.1 or higher
+- **Database**:
+  - MySQL 8.0+ OR
+  - MariaDB 10.11+
+- **Web Server**:
+  - Apache 2.4.7+ with `mod_rewrite` and `mod_headers` OR
+  - Nginx
+- **Operating System**: Linux-based OS
+
+A site moves to Drupal 12 from YMCA Website Services 11.5.0.0 only. See the [important versions for the upgrade path]({{< relref "Important-versions-for-upgrade-path" >}}).
+
+### For Drupal 11 (Current Stable Version)
+
+- **Drupal**: 11.5.x (as of YMCA Website Services 11.5.0.0)
 - **PHP**: 8.3 or higher (8.4 and 8.5 supported)
 - **Composer**: 2.0 or higher
 - **Database**:
@@ -54,6 +69,12 @@ For detailed requirements, see the [official Drupal system requirements](https:/
 
 ## Version-Specific Requirements
 
+### Drupal 12 (Alpha)
+
+- **PHP**: 8.5 only, with argon2 support
+- **MySQL**: 8.0+ or MariaDB 10.11+ (MariaDB 10.6 is no longer enough)
+- **Upgrade from**: YMCA Website Services 11.5.0.0
+
 ### Drupal 11 (Stable)
 
 - **PHP**: 8.3 or higher (8.4 and 8.5 supported)
@@ -66,7 +87,7 @@ For detailed requirements, see the [official Drupal system requirements](https:/
 - **PHP**: 8.1 or higher
 - **MySQL**: 5.7.8+ or MariaDB 10.3.7+
 - See [Drupal 10 upgrade guide](../drupal-10-update/)
-- **Support until**: December 9, 2026
+- **Support ended**: December 9, 2026
 
 ### Drupal 9 (End of Life)
 
