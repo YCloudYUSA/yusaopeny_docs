@@ -1,4 +1,53 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Release Notes on YMCA Website Services</title><link>/blog/releases/</link><description>Recent content in Release Notes on YMCA Website Services</description><generator>Hugo</generator><language>en</language><atom:link href="/blog/releases/index.xml" rel="self" type="application/rss+xml"/><item><title>Digital Services Release 11.5.0.0-rc1</title><link>/blog/2026/12/15/digital-services-release-11.5.0.0-rc1/</link><pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate><guid>/blog/2026/12/15/digital-services-release-11.5.0.0-rc1/</guid><description>&lt;p>&lt;strong>Full Changelog&lt;/strong>: 
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Release Notes on YMCA Website Services</title><link>/blog/releases/</link><description>Recent content in Release Notes on YMCA Website Services</description><generator>Hugo</generator><language>en</language><atom:link href="/blog/releases/index.xml" rel="self" type="application/rss+xml"/><item><title>Digital Services Release 11.5.0.0</title><link>/blog/2026/12/21/digital-services-release-11.5.0.0/</link><pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate><guid>/blog/2026/12/21/digital-services-release-11.5.0.0/</guid><description>&lt;p>&lt;strong>Full Changelog&lt;/strong>: 
+
+
+
+&lt;a href="https://github.com/YCloudYUSA/yusaopeny/compare/11.4.0.2...11.5.0.0" target="_blank">https://github.com/YCloudYUSA/yusaopeny/compare/11.4.0.2...11.5.0.0&lt;/a>&lt;/p>
+&lt;p>YMCA Website Services 11.5.0.0 is the first stable release in the 11.5 line and updates sites to Drupal core 11.5.
+For the earlier release candidates, see 
+
+
+
+
+ 
+ 
+ 
+ &lt;a href="/blog/2026/12/15/digital-services-release-11.5.0.0-rc1/">Digital Services Release 11.5.0.0-rc1&lt;/a>
+and 
+
+
+
+&lt;a href="https://github.com/YCloudYUSA/yusaopeny/releases/tag/11.5.0.0-rc2" target="_blank">11.5.0.0-rc2&lt;/a>.&lt;/p>
+&lt;h2 id="whats-new">What&amp;rsquo;s new&lt;a class="td-heading-self-link" href="#whats-new" aria-label="Heading self-link">&lt;/a>&lt;/h2>
+&lt;p>Drupal 11.5 requires scripts to declare their core dependencies explicitly, or pages can fail with &lt;code>jQuery is not defined&lt;/code>
+errors. This release adds those missing dependencies across:&lt;/p>
+&lt;ul>
+&lt;li>The distribution&amp;rsquo;s own modules&lt;/li>
+&lt;li>Patches for Webform, CKEditor 5 Plugin Pack, Bootstrap Styles, and Layout Builder Blocks&lt;/li>
+&lt;li>New releases of &lt;code>openy_custom&lt;/code>, &lt;code>openy_features&lt;/code>, &lt;code>yusaopeny_gated_content&lt;/code>, and &lt;code>yusaopeny_memberships&lt;/code>&lt;/li>
+&lt;/ul>
+&lt;h2 id="fixed">Fixed&lt;a class="td-heading-self-link" href="#fixed" aria-label="Heading self-link">&lt;/a>&lt;/h2>
+&lt;ul>
+&lt;li>&lt;strong>JavaScript dependencies on Drupal 11.5:&lt;/strong> Pages with webforms, CKEditor 5 fields, Layout Builder blocks and styles,
+alerts, events, class listings, Virtual Y, and memberships no longer throw JavaScript errors such as
+&lt;code>jQuery is not defined&lt;/code>.&lt;/li>
+&lt;li>&lt;strong>Database updates with removed form widgets:&lt;/strong> Database updates no longer fail on form fields that reference removed
+widgets; the missing widget is replaced before core updates run.&lt;/li>
+&lt;li>&lt;strong>Camp pages (&lt;code>openy_lily&lt;/code> 1.2.4):&lt;/strong> Camp pages that display an address no longer error, and large camp logos no
+longer overlap the menu.&lt;/li>
+&lt;li>&lt;strong>Tables (&lt;code>lb_table&lt;/code> 1.2.1):&lt;/strong> Tables placed outside Table blocks no longer break page scripts.&lt;/li>
+&lt;li>&lt;strong>Activity Finder (&lt;code>yusaopeny_activity_finder&lt;/code> 7.4.2):&lt;/strong> Activity Finder 4 opens on the results step without errors, and keyboard
+navigation for filters works again.&lt;/li>
+&lt;li>&lt;strong>Security:&lt;/strong> Updates Drupal core to 11.5.1 (
+
+
+
+&lt;a href="https://www.drupal.org/sa-core-2026-020" target="_blank">SA-CORE-2026-020&lt;/a>) and Guzzle
+to 7.19.1.&lt;/li>
+&lt;/ul>
+&lt;hr>
+&lt;h2 id="upgrade">Upgrade&lt;a class="td-heading-self-link" href="#upgrade" aria-label="Heading self-link">&lt;/a>&lt;/h2>
+&lt;p>Before you start, check two things:&lt;/p></description></item><item><title>Digital Services Release 11.5.0.0-rc1</title><link>/blog/2026/12/15/digital-services-release-11.5.0.0-rc1/</link><pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate><guid>/blog/2026/12/15/digital-services-release-11.5.0.0-rc1/</guid><description>&lt;p>&lt;strong>Full Changelog&lt;/strong>: 
 
 
 
