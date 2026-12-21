@@ -10,6 +10,10 @@ date: 2026-12-09
 `12.0.0.0-alpha1` is the first release of the distribution for **Drupal 12 only** (constraints `^12`; it cannot be installed on Drupal 11). It is for testing: **live sites must not be updated to it** and stay on [11.4.0.1](https://github.com/YCloudYUSA/yusaopeny/releases/tag/11.4.0.1). An alpha for Drupal 11.5 may follow as a separate release.
 {{% /alert %}}
 
+{{% alert title="Upgrade path changed in 12.0.0.0-alpha2" color="info" %}}
+Starting with [12.0.0.0-alpha2]({{< relref "/blog/releases/release-ds-12.0.0.0-alpha2" >}}), 11.5.0.0 is a required step: update your site to 11.5.0.0 and run `drush updb` before moving to Drupal 12. The Upgrade steps below remain as written for alpha1.
+{{% /alert %}}
+
 Package tables compare the 11.4 build (core 11.4.14, `ycloudyusa/yusaopeny` 11.4.0.0) with the Drupal 12 build lock of 2026-12-07, updated where a later change is named. Anything not confirmed is marked **unknown** or **to confirm**.
 
 ## Summary
